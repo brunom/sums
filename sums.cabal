@@ -41,7 +41,8 @@ executable sums
     -- other-extensions:
 
     -- Other library packages from which modules are imported.
-    build-depends:    base ^>=4.21.0.0
+    build-depends:    base ^>=4.21.0.0,
+                      ghc-heap ^>=9.12.2
 
     -- Directories containing source files.
     hs-source-dirs:   app
